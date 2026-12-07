@@ -62,19 +62,14 @@ jupyter notebook
 | 1 | `01_giris_bulut_sunucusu.ipynb` | Giriş: decision variable, LP vs ILP | 30 dk | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/main/01_giris_bulut_sunucusu.ipynb) |
 | 2 | `02_sinav_takvimi.ipynb` | Ana problem: binary değişkenler, graph coloring | 35 dk | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/main/02_sinav_takvimi.ipynb) |
 | 3 | `03_alistirma_knapsack.ipynb` | Alıştırma: knapsack, kendin modelle | 25 dk | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/main/03_alistirma_knapsack.ipynb) |
-| 4 | `04_bonus_task_assignment.ipynb` | Bonus: MILP, makespan minimizasyonu | ev ödevi | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/main/04_bonus_task_assignment.ipynb) |
+| 4 | `04_task_assignment.ipynb` | MILP: makespan minimizasyonu, Gantt | 30-45 dk | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/main/04_task_assignment.ipynb) |
+| 5 | `05_guvenlik_kamerasi.ipynb` | Graph domination: güvenlik kamerası yerleşimi | 30-45 dk | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/main/05_guvenlik_kamerasi.ipynb) |
 
-### Colab'da kullanım notu
+> **Not:** 04 ve 05 numaralı notebook'lardan biri workshop kapanışında kullanılabilir; ikisi de bağımsız olarak çalışır.
 
-Notebook'ların ilk hücresi Colab ortamını otomatik olarak algılar ve `pulp` paketini kurar. Ayrıca `utils/plotting.py` dosyasına erişmek için repoyu Colab'a klonlar:
+### Colab'da kullanım
 
-```python
-import sys
-if "google.colab" in sys.modules:
-    !pip install -q pulp
-    !git clone https://github.com/Meliksahcaliskan/ILP_Workshop.git
-    sys.path.insert(0, "ILP_Workshop")
-```
+Notebook'ların ilk hücresi Colab ortamını otomatik olarak algılar, `pulp` paketini kurar ve repoyu klonlar — ekstra kurulum gerekmez.
 
 ---
 
@@ -83,11 +78,11 @@ if "google.colab" in sys.modules:
 | Süre | Bölüm | Notebook |
 |------|-------|----------|
 | 0:00 – 0:10 | Açılış, kurulum kontrolü | `00_setup_check` |
-| 0:10 – 0:40 | Giriş problemi: kavramlar, grafik, LP vs ILP | `01_giris_bulut_sunucusu` |
+| 0:10 – 0:40 | Giriş problemi: kavramlar, LP vs ILP | `01_giris_bulut_sunucusu` |
 | 0:40 – 1:15 | Sınav takvimi: graph coloring, değiştir-gözlemle | `02_sinav_takvimi` |
 | 1:15 – 1:25 | Mola | — |
 | 1:25 – 1:50 | Knapsack alıştırması (15 dk bireysel + 10 dk çözüm) | `03_alistirma_knapsack` |
-| 1:50 – 2:00 | Kapanış: NP-hardness, kaynaklar, bonus | `kaynaklar.md`, `04_bonus` |
+| 1:50 – 2:00 | Kapanış: NP-hardness, kaynaklar, ek problem tanıtımı | `04` veya `05` |
 
 ---
 
@@ -99,5 +94,11 @@ Bkz. [kaynaklar.md](kaynaklar.md)
 
 ## 🌿 Branch Yapısı
 
-- **`main`** — Workshop materyalleri (çözümsüz alıştırmalar)
+- **`main`** — Workshop materyalleri (notebook'lar)
 - **`solutions`** — Çözümlü notebook'lar (`solutions/` klasörü altında)
+
+| Çözüm Notebook | Colab |
+|----------------|-------|
+| `03_alistirma_knapsack_cozum.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/solutions/solutions/03_alistirma_knapsack_cozum.ipynb) |
+| `04_task_assignment_cozum.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/solutions/solutions/04_task_assignment_cozum.ipynb) |
+| `05_guvenlik_kamerasi_cozum.ipynb` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Meliksahcaliskan/ILP_Workshop/blob/solutions/solutions/05_guvenlik_kamerasi_cozum.ipynb) |
